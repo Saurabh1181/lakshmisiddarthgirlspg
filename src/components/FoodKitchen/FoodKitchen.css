@@ -1,0 +1,58 @@
+.food-kitchen-section,
+.other-charges-section,
+.house-rules-section {
+  padding: 2.5rem 1rem;
+}
+
+.section-card {
+  background: white;
+  border-radius: 24px;
+  padding: 1.75rem;
+  box-shadow: 0 16px 40px rgba(15, 23, 42, 0.08);
+}
+
+.section-title {
+  font-size: 1.35rem;
+  font-weight: 700;
+  margin-bottom: 1.25rem;
+  color: #111827;
+}
+
+.section-items {
+  display: grid;
+  gap: 1rem;
+}
+
+.section-item {
+  display: flex;
+  gap: 1rem;
+  align-items: flex-start;
+}
+
+.item-icon {
+  min-width: 3rem;
+  min-height: 3rem;
+  background: #eef2ff;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #f31818;
+}
+
+.item-label {
+  font-weight: 600;
+  color: #111827;
+  margin-bottom: 0.25rem;
+}
+
+.item-detail {
+  color: #6b7280;
+  font-size: 0.95rem;
+}
+
+@media (min-width: 768px) {
+  .section-items {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}

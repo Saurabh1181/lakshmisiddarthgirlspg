@@ -1,0 +1,1 @@
+Cleaning up old .cjs files: they were replaced by .js configs.

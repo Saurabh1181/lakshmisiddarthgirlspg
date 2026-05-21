@@ -1,0 +1,197 @@
+﻿.f-wrapper {
+  width: 100%;
+  overflow: hidden;
+  padding: 3rem 0 1.5rem;
+  background: linear-gradient(180deg, rgba(15, 23, 42, 0.95) 0%, rgba(15, 23, 42, 1) 100%);
+  color: #f8fafc;
+}
+
+.f-container {
+  display: flex;
+  justify-content: space-between;
+  gap: 2rem;
+  padding: 2rem 2rem 1.5rem;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 30px;
+  background: rgba(255, 255, 255, 0.04);
+  box-shadow: 0 24px 60px rgba(15, 23, 42, 0.35);
+}
+
+.f-brand,
+.f-links,
+.f-contact {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  min-width: 220px;
+}
+
+.f-logo {
+  width: 130px;
+  object-fit: contain;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  padding: 0.5rem;
+  background: rgba(255, 255, 255, 0.06);
+}
+
+.f-brandText {
+  max-width: 320px;
+  line-height: 1.8;
+  color: rgba(248, 250, 252, 0.8);
+}
+
+.f-social {
+  gap: 1rem;
+}
+
+.f-social a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.08);
+  color: #fff;
+  transition: transform 0.2s ease, background 0.2s ease;
+}
+
+.f-social a:hover {
+  transform: translateY(-2px);
+  background: rgba(59, 130, 246, 0.25);
+}
+
+.sectionTitle {
+  font-size: 1.05rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  margin-bottom: 0.25rem;
+}
+
+.f-links a,
+.f-bottomMenu a {
+  color: rgba(248, 250, 252, 0.8);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.f-links a:hover,
+.f-bottomMenu a:hover {
+  color: #fff;
+}
+
+.f-links {
+  gap: 0.75rem;
+}
+
+.contactItem {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  color: rgba(248, 250, 252, 0.82);
+}
+
+.newsletter {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin-top: 0.5rem;
+}
+
+.newsletterTitle {
+  font-weight: 500;
+  color: rgba(248, 250, 252, 0.9);
+}
+
+.newsletterInput {
+  display: flex;
+  width: 100%;
+  max-width: 320px;
+  gap: 0.5rem;
+}
+
+.newsletterInput input {
+  flex: 1;
+  min-height: 44px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: rgba(255, 255, 255, 0.08);
+  color: #fff;
+  padding: 0 1rem;
+}
+
+.newsletterInput input::placeholder {
+  color: rgba(248, 250, 252, 0.5);
+}
+
+.newsletterInput button {
+  min-width: 110px;
+  border: none;
+  border-radius: 999px;
+  background: #3b82f6;
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.newsletterInput button:hover {
+  background: #2563eb;
+}
+
+.f-bottom {
+  margin-top: 1.5rem;
+  padding: 1rem 2rem 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  gap: 1rem;
+  justify-content: space-between;
+  color: rgba(248, 250, 252, 0.7);
+  font-size: 0.95rem;
+}
+
+.f-bottomMenu {
+  gap: 1rem;
+}
+
+@media (max-width: 900px) {
+  .f-container {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .f-brand,
+  .f-links,
+  .f-contact {
+    width: 100%;
+    align-items: center;
+  }
+
+  .contactItem {
+    justify-content: center;
+  }
+
+  .newsletterInput {
+    flex-direction: column;
+  }
+
+  .f-bottom {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+@media (max-width: 560px) {
+  .f-container {
+    padding: 1.5rem 1rem 1rem;
+  }
+
+  .f-bottom {
+    padding: 1rem 1rem 0;
+  }
+
+  .newsletterInput button {
+    width: 100%;
+  }
+}
